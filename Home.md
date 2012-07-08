@@ -1,13 +1,14 @@
-qaul.net - tools for the next revolution
-========================================
+qaul.net Documentation
+----------------------
 
 qaul.net implements a redundant, open communication principle, in which wireless-enabled computers and mobile devices can directly form a spontaneous network. Chat functions, file sharing and voice chat is possible independent of internet and cellular networks.
+
 http://www.qaul.net
 
 Documentation
 --------------
 
-* [Software Architecture] (SoftwareArchitecture)
+* [Software Architecture] (wiki/SoftwareArchitecture)
 
 
 System Specific Instructions
