@@ -16,10 +16,10 @@ System Specific Instructions
 
 qaul.net works on following operating systems (new ports are very welcome)
 
-* [ Windows ] (wiki/win/Home.md)
-* [ OSX ]     (wiki/osx/Home.md)
-* [ Linux ]   (wiki/linux/Home.md)
-* [ Android ] (wiki/android/Home.md)
+* [ Windows ] (wiki/win/Home)
+* [ OSX ]     (wiki/osx/Home)
+* [ Linux ]   (wiki/linux/Home)
+* [ Android ] (wiki/android/Home)
 
 
 ### Compile & Build Instructions
