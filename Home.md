@@ -24,7 +24,7 @@ qaul.net works on following operating systems (new ports are very welcome)
 
 ### Compile & Build Instructions
 
-* [ Windows ] (/WachterJud/qaul.net/blob/master/win/Home.md)
-* [ OSX ]     (/WachterJud/qaul.net/blob/master/osx/Home.md)
-* [ Linux ]   (/WachterJud/qaul.net/blob/master/linux/Home.md)
-* [ Android ] (/WachterJud/qaul.net/blob/master/android/Home.md)
+* [ Windows ] (/WachterJud/qaul.net/blob/master/win/README.md)
+* [ OSX ]     (/WachterJud/qaul.net/blob/master/osx/README.md)
+* [ Linux ]   (/WachterJud/qaul.net/blob/master/linux/README.md)
+* [ Android ] (/WachterJud/qaul.net/blob/master/android/README.md)
