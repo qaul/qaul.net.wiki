@@ -13,3 +13,11 @@ http://www.qaul.net
 * [Software Architecture] (wiki/SoftwareArchitecture)
 * [Viral Spreading] (wiki/ViralSpreading)
 * [GUI Development] (wiki/GuiDevelopment)
+
+## Compile & Build Instructions
+
+* [ Windows ] (/WachterJud/qaul.net/blob/master/win/README.md)
+* [ OSX ]     (/WachterJud/qaul.net/blob/master/osx/README.md)
+* [ Linux ]   (/WachterJud/qaul.net/blob/master/linux/README.md)
+* [ Android ] (/WachterJud/qaul.net/blob/master/android/README.md)
+* [ iOS ] (/WachterJud/qaul.net/blob/master/ios/README.md)
