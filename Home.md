@@ -7,7 +7,7 @@ qaul.net implements a redundant, open communication principle, in which wireless
 
 http://www.qaul.net
 
-Documentation
+Pages on this wiki
 --------------
 
 * [Frequently Asked Questions FAQ] (wiki/FAQ)
