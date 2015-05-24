@@ -6,3 +6,12 @@ qaul.net Documentation
 qaul.net implements a redundant, open communication principle, in which wireless-enabled computers and mobile devices can directly form a spontaneous network. Chat functions, file sharing and voice chat is possible independent of internet and cellular networks. Because qaul.net creates an instant ad-hoc mesh network, you can do anything you want over it, and is not hindered by the feature set of the qaul.net client interface.
 
 http://www.qaul.net
+
+Documentation
+--------------
+
+* [Frequently Asked Questions FAQ] (wiki/FAQ)
+* [Roadmap and Tasks] (wiki/RoadmapTasks)
+* [Software Architecture] (wiki/SoftwareArchitecture)
+* [Viral Spreading] (wiki/ViralSpreading)
+* [GUI Development] (wiki/GuiDevelopment)
