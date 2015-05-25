@@ -2,9 +2,17 @@
 
 # qaul.net Documentation
 
-Qaul.net implements a redundant, open communication principle, in which wireless-enabled computers and mobile devices can directly form a spontaneous network. Chat functions, file sharing and voice chat is possible independent of internet and cellular networks. Because qaul.net creates an instant ad-hoc mesh network, you can do anything you want over it, and is not hindered by the feature set of the qaul.net client interface.
+**qaul.net** is an ad-hoc wireless mesh-network suite that harnesses the 
+power of everyday devices such as computers and smartphone to create a 
+**Democratic**, **Non-Centralized**, **Mesh Network** on which users can 
+share files, have voice chats and send each other messages, however the 
+power of qaul.net allows and endless feature set as anyone can run any 
+LAN-based application over the network. qaul.net removes the dependence 
+on the centralized services such as the Internet and cellular networks 
+and creates a network that anyone can be part of and share freely with 
+no censorship what so ever.
 
-Read more about Qual.net at the official site http://www.qaul.net.
+Read more about qaul.net at the official site http://www.qaul.net.
 
 ## Pages on this wiki
 
