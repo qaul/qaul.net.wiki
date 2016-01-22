@@ -13,7 +13,7 @@ to your local web directory. To populate it one should copy the test files from
 [testing/www_GUI-test_static](https://github.com/WachterJud/qaul.net_legacy/tree/master/testing/www_GUI-test_static) 
 into the same directory.
 
-    cp www /PathToYourLocalWebDirectory
-    cp testing/www_GUI-test_static /PathToYourLocalWebDirectory
+    cp GUI/www /PathToYourLocalWebDirectory
+    cp GUI/www_GUI-test_static /PathToYourLocalWebDirectory
 
 Now invoke the page `qaul.html` in your web browser. 
