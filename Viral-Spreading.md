@@ -1,6 +1,3 @@
-Viral Spreading
-===============
-
 ![](http://www.qaul.net/img/qaul-net.png)
 
 qaul.net can be passed on from user to user. Every qaul.net device that contains a 
